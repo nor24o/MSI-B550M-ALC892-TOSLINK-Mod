@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Rollback to MSI B550M PRO-VDH (MS-7C95) Realtek ALC892 factory BIOS pin config (Key 0023)
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0023\PinConfigOverrideVerbs]
+"0048"=hex:f0,1c,e7,01
+"0049"=hex:11,1d,e7,01
+"0050"=hex:11,1e,e7,01
+"0051"=hex:41,1f,e7,01
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0023\GlobalSettings]
+"SendFakePcxCfgDefVerbs"=hex:00,00,00,00
+"SpdifOutputEchosRearRenderWhenNoAc3"=hex:01,00,00,00

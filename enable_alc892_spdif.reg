@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Manual override for MSI B550M PRO-VDH (MS-7C95) - Realtek ALC892 (Key 0023)
+; NOTE: Use Install-Startup-Task.bat for automatic self-healing even if Windows renumbers 0023.
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0023\PinConfigOverrideVerbs]
+"0048"=hex:50,1c,e7,01
+"0049"=hex:11,1d,e7,01
+"0050"=hex:45,1e,e7,01
+"0051"=hex:01,1f,e7,01
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e96c-e325-11ce-bfc1-08002be10318}\0023\GlobalSettings]
+"SendFakePcxCfgDefVerbs"=hex:01,00,00,00
+"SpdifOutputEchosRearRenderWhenNoAc3"=hex:00,00,00,00
